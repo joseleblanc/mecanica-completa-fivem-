@@ -1,0 +1,23 @@
+BASTAR DAR START NO SCRIPT  PELO CFG E CONFIGURAR COMO DESEJADO NO config.lua
+NAO NESCESSARIO POIS JA TEM UMA CONFIGURACAO LEGAL
+
+ADICIONE NOS ITENS DA BASE
+
+["ouro sujo"] = { "Ouro sujo", "none", 1.4, nil, nil},
+["aluminio sujo"] = { "Aluminio sujo", "none", 0.8, nil, nil},
+["ferro sujo"] = { "Ferro sujo", "none", 1.1, nil, nil},
+["bronze sujo"] = { "Bronze sujo", "none", 1.2, nil, nil},
+["prata suja"] = { "Prata suja", "none", 1.1, nil, nil},
+["ametista suja"] = { "Ametista suja", "none", 1.0, nil, nil},
+["diamante sujo"] = { "Diamante", "none", 1.8, nil, nil},
+
+
+["ouro"] = { "Ouro", "none", 1.0, nil, nil},
+["ferro"] = { "Ferro", "none", 0.1, nil, nil},
+["bronze"] = { "Bronze", "none", 1.0, nil, nil},
+["prata"] = { "Prata", "none", 1.1, nil, nil},
+["ametista"] = { "Ametista", "none", 1.0, nil, nil},
+["diamante"] = { "Diamante", "none", 1.0, nil, nil},
+
+
+

@@ -1,0 +1,11 @@
+basta iniciar o script colocando no cfg e abrir o arquivo .config e configurar
+conforme o desejado 
+
+configure o blip de tirar foto o local de desmanchar 
+os itens a receber dinheiro sujo e chassi raspado configure a quantidade 
+
+crie webhooks no discord para salvar a imagem e depois enviar uma log com informacoes
+do desmanche no discord como registro de controle 
+
+
+adicione o itens da sua base o item "ChassiRaspado" com essa formatacao de escrita
